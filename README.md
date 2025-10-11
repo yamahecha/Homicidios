@@ -6,6 +6,6 @@ Analisis descriptivo de los homicidios en Colombia entre los años 2003 y 2025 u
 **DL_Municipios.csv**: Código de la División Politico Administrativa del pais geolocalizado por Municipios. Fuente: Datos Abiertos.
 
 **DL_Homicidios.csv**:
--Algo 1
--Algo 2
--Algo 3
+Muertes que fueron causadas por otra persona por cualquier tipo de elemento. (Se mide en víctimas). Fuente: Datos Abiertos.
+Incluye: Civiles, miembros de la Fuerza Pública y personas pertenecientes a grupos criminales.
+Excluye: Muertes ocurridas en accidentes de tránsito vehicular.
